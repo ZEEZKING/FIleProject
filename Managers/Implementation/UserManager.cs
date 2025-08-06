@@ -74,5 +74,10 @@ namespace FIleProject.Managers.Implementation
                 }
             }
         }
+
+        public void RegisterUser(string name, string email, int age, string address, string phoneNumber)
+        {
+            throw new NotImplementedException();
+        }
     }                              
 }

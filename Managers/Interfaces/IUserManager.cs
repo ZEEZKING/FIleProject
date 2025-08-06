@@ -11,5 +11,6 @@ namespace FIleProject.Managers.Interfaces
         void AddUser(User user);
         User GetUserById(int id);
         IEnumerable<User> GetAllUsers();
+        void RegisterUser(string name, string email, int age, string address, string phoneNumber);
     }
 }
